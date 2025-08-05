@@ -1,0 +1,1 @@
+A Java-based GUI application that simulates core banking operations such as account creation,deposit,withdrawal,balance inquiry,mini statement,PIN change and fast cash.Built using java Swing for the user interface and JDBC for database connectivity(MYSQL),this project mimics the functioning of an ATM and demonstrates core OOP principles and database interaction.
